@@ -2,7 +2,7 @@
 
 **Independent Researcher**
 
-Orcid: https://orcid.org/0009-0004-2660-044X
+ORCID: [0009-0004-2660-044X](https://orcid.org/0009-0004-2660-044X)
 
 ### Research Interests
 
@@ -24,7 +24,8 @@ More recent work applies these ideas to quantum foundations and quantum gravity.
 
 **List of publications**
 
-Thomas, R. (2026). Global Causal Structure With Emergent Relativistic Kinematics. Zenodo. https://doi.org/10.5281/zenodo.20273085
+Thomas, R. (2026). Global Causal Structure With Emergent Relativistic Kinematics. Zenodo.  Paper DOI: [10.5281/zenodo.20273085](https://doi.org/10.5281/zenodo.20273085)
+
 
 We present a minimal kinematic framework in which global causal order is decoupled from local Lorentzian light‑cone structure. By introducing a global causal ordering on the set of spacetime events, independent of coordinate time and local inertial frames, we show that the standard causality objection to faster‑than‑light (FTL) propagation is not logically unavoidable.
 
