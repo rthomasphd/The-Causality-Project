@@ -31,44 +31,46 @@ We present a minimal kinematic framework in which global causal order is decoupl
 
 
 
-Richard, T. (2026). Geometric Realization of Global Causal Structure in Relativistic Spacetime. Zenodo. https://doi.org/10.5281/zenodo.20277485 [10.5281/zenodo.20277485](https://doi.org/10.5281/zenodo.20277485)
+Richard, T. (2026). Geometric Realization of Global Causal Structure in Relativistic Spacetime.Paper DOI:
+[10.5281/zenodo.20277485](https://doi.org/10.5281/zenodo.20277485)
 
 
 We demonstrate that global causal structure can be encoded independently of Lorentzian light‑cone kinematics via a scalar time function defining a preferred foliation. Within stably causal spacetimes, this allows superluminal propagation without violation of causal consistency.
 
 
 
-Thomas, R. (2026). Dynamical Realization of Global Causal Structure in Relativistic Spacetime. Zenodo. https://doi.org/10.5281/zenodo.20312035
+Thomas, R. (2026). Dynamical Realization of Global Causal Structure in Relativistic Spacetime. Paper DOI: [10.5281/zenodo.20312035](https://doi.org/10.5281/zenodo.20312035)
 
 We promote the kinematic notion of global causal ordering—previously introduced via a scalar function T : M → R with everywhere timelike gradient—to a dynamical scalar field while preserving local relativistic physics. The resulting minimal action yields a framework in which causal structure participates in spacetime dynamics without introducing observable preferred-frame effects or modifying light-cone propagation.
 
 
 
-Thomas, R. (2026). On the Existence and Role of Global Time Functions in Causal Structure. Zenodo. https://doi.org/10.5281/zenodo.20346618
+Thomas, R. (2026). On the Existence and Role of Global Time Functions in Causal Structure. Paper DOI: [10.5281/zenodo.20346618](https://doi.org/10.5281/zenodo.20346618)
 
 In this work, we investigate the conditions under which such a global ordering field can exist. We show that scalar functions with everywhere timelike gradient are well known in general relativity as characterizations of stably causal spacetimes, but are traditionally used only as diagnostic tools.
 
 
 
-Thomas, R. (2026). Global Causal Ordering and the Resolution of Closed Timelike Curve Paradoxes. Zenodo. https://doi.org/10.5281/zenodo.20346815
+Thomas, R. (2026). Global Causal Ordering and the Resolution of Closed Timelike Curve Paradoxes. Paper DOI: [10.5281/zenodo.20346815](https://doi.org/10.5281/zenodo.20346815)
+
 
 Unlike self-consistency approaches, which restrict allowed histories after they are formed, the present framework defines admissible trajectories such that causally inconsistent paths are excluded *ab initio*. Causal consistency therefore requires no additional global constraints or speculative dynamical mechanisms, but follows directly from a local admissibility condition. 
 
 
 
-Thomas, R. (2026). A Field-Theoretic Realization of Global Causal Ordering in Spacetimes with Closed Timelike Curves. Zenodo. https://doi.org/10.5281/zenodo.20347118
+Thomas, R. (2026). A Field-Theoretic Realization of Global Causal Ordering in Spacetimes with Closed Timelike Curves. Paper DOI: [10.5281/zenodo.20347118](https://doi.org/10.5281/zenodo.20347118)
 
 Closed timelike curves (CTCs) permitted by general relativity appear to allow causal paradoxes. Prior work proposed resolving these by redefining causal admissibility. Here we embed that concept into a field-theoretic model by introducing a scalar field T with a timelike gradient, enforced dynamically via an action principle. This ensures that while spacetime may admit CTCs, physically admissible trajectories cannot realize them.
 
 
 
-Thomas, R. (2026). Global Causal Ordering as a Selection Principle: Application to Gödel and Kerr Spacetimes. Zenodo. https://doi.org/10.5281/zenodo.20347329
+Thomas, R. (2026). Global Causal Ordering as a Selection Principle: Application to Gödel and Kerr Spacetimes. Paper DOI: [10.5281/zenodo.20347329](https://doi.org/10.5281/zenodo.20347329)
 
 We recently introduced a field-theoretic realization of global causal ordering via a scalar field T with everywhere timelike gradient, enforcing monotonicity of admissible trajectories. In this note, we examine the implications of this framework in spacetimes known to admit closed timelike curves (CTCs), focusing on the Gödel universe and Kerr spacetime.
 
 
 
-Thomas, R. (2026). Dynamical Suppression of Closed Timelike Curves via Global Causal Fields. Zenodo. https://doi.org/10.5281/zenodo.20350321
+Thomas, R. (2026). Dynamical Suppression of Closed Timelike Curves via Global Causal Fields. Paper DOI: [10.5281/zenodo.20350321](https://doi.org/10.5281/zenodo.20350321)
 
 We extend the global causal ordering framework by coupling a normalized scalar field
 Tsatisfying gμν ∂μ T ∂ν T = −1. In Kerr spacetime [1], as the metric component gφφ approaches
@@ -76,55 +78,55 @@ zero from above, maintaining this normalization requires a divergence in ∂φ T
 stress-energy tensor diverges, producing strong gravitational backreaction that prevents entry
 into the causality-violating regime.
 
-Thomas, R. (2026). A Dynamical Mechanism for Causal Consistency in General Relativity via a Global Time Field. Zenodo. https://doi.org/10.5281/zenodo.20386159
+Thomas, R. (2026). A Dynamical Mechanism for Causal Consistency in General Relativity via a Global Time Field. Paper DOI: [10.5281/zenodo.20386159](https://doi.org/10.5281/zenodo.20386159)
 
 We present a unified framework in which global causal ordering in spacetime is realized as a dynamical consequence of a covariantly defined scalar field. The field is constrained to have a fixed timelike gradient, establishing a global ordering structure that is consistent in causally well-behaved geometries but becomes incompatible with spacetimes admitting closed timelike curves (CTCs).
 
 
 
-Thomas, R. (2026). A Kinematic Extension of Globally Ordered Spacetime: Superluminal Time Dilation and Practical FTL Trajectories (Version Ver. 1). Zenodo. https://doi.org/10.5281/zenodo.21751073
+Thomas, R. (2026). A Kinematic Extension of Globally Ordered Spacetime: Superluminal Time Dilation and Practical FTL Trajectories Paper DOI: [10.5281/zenodo.21751073](https://doi.org/10.5281/zenodo.21751073)
 
 We extend the global causal-ordering framework developed in Thomas (2026a) and the dynamical global-time field formalism established in Thomas (2026i) to construct a consistent kinematic description of faster-than-light (FTL) motion. Having established a globally ordered spacetime in which superluminal propagation is logically and dynamically consistent, we now extend the framework to derive the corresponding kinematics.
 
 
 
-Thomas, R. (2026). A Minimal Altitude‑Differential Optical Clock Test for a Global Temporal Field (Version Ver. 2.1). Zenodo. https://doi.org/10.5281/zenodo.21997575
+Thomas, R. (2026). A Minimal Altitude‑Differential Optical Clock Test for a Global Temporal Field Paper DOI: [10.5281/zenodo.21997575](https://doi.org/10.5281/zenodo.21997575)
 
 We present a minimal experimental test for a hypothesized global temporal field T using two identical optical lattice clocks placed at different altitudes and compared over a stabilized fiber link. In General Relativity, the fractional proper‑time difference between the clocks is determined solely by the gravitational potential difference.
 
 
 
-Thomas, R. (2026). Constraints on a Global Temporal Field from ACES Gravitational‑Redshift Sensitivity. Zenodo. https://doi.org/10.5281/zenodo.22051714
+Thomas, R. (2026). Constraints on a Global Temporal Field from ACES Gravitational‑Redshift Sensitivity. Paper DOI: [10.5281/zenodo.22051714](https://doi.org/10.5281/zenodo.22051714)
 
 We analyze a minimal phenomenological model in which a global temporal field T introduces a linear correction to the gravitational redshift through a coupling constant a. 
 
 
 
-Thomas, R. (2026). Temporal-Field-Induced Asymmetry in Two-Way Time Transfer: Constraints from ACES Microwave Link Simulations. Zenodo. https://doi.org/10.5281/zenodo.22070984
+Thomas, R. (2026). Temporal-Field-Induced Asymmetry in Two-Way Time Transfer: Constraints from ACES Microwave Link Simulations. Paper DOI: [10.5281/zenodo.22070984](https://doi.org/10.5281/zenodo.22070984)
 
 This work analyzes a predicted directional asymmetry in two‑way microwave time transfer arising from a temporal‑field correction to signal propagation. Using ACES‑like uplink and downlink parameters, we compute the expected magnitude of the asymmetry and compare it against the mission’s picosecond‑level timing noise.
 
 
 
-Thomas, R. (2026). GLOBAL CITATIONS AND CONCEPTUAL BACKGROUND FOR THE SPACETIME FRAMEWORK. Zenodo. https://doi.org/10.5281/zenodo.22167592
+Thomas, R. (2026). GLOBAL CITATIONS AND CONCEPTUAL BACKGROUND FOR THE SPACETIME FRAMEWORK. Paper DOI: [10.5281/zenodo.22167592](https://doi.org/10.5281/zenodo.22167592)
 
 This list of papers contains the works referenced in my Global T Framework series. While I may have read these papers and not used specific examples from these papers they certainly influenced my work and credit should be given to their influence. 
 
 
 
-Thomas, R. (2026). My journey to Global T concept or the Multi Level Temporal Manifold Idea. Zenodo. https://doi.org/10.5281/zenodo.22167613
+Thomas, R. (2026). My journey to Global T concept or the Multi Level Temporal Manifold Idea. Paper DOI: [10.5281/zenodo.22167613](https://doi.org/10.5281/zenodo.22167613)
 
 This is a rather irreverent and whimiscal description of why I undertook the Global T or the Causal structure series of papers.
 
 
 
-Thomas, R. (2026). Temporal Boundaries from Geodesic Focusing and Matter‑Driven Curvature. Zenodo. https://doi.org/10.5281/zenodo.22984498
+Thomas, R. (2026). Temporal Boundaries from Geodesic Focusing and Matter‑Driven Curvature. Paper DOI: [10.5281/zenodo.22984498](https://doi.org/10.5281/zenodo.22984498)
 
 The temporal field T evolves according to dT/dτ=α θ T, tying its behavior directly to the expansion scalar θ of a geodesic congruence. Because θ is driven by matter through the curvature term Rabuaub in Raychaudhuri’s equation, the collapse of T at a caustic reflects the integrated influence of stress–energy on geodesic focusing. When θ→−∞, the integral of θ diverges and T reaches zero, defining a temporal boundary that worldlines cannot cross. 
 
 
 
-Thomas, R. (2026). The Temporal Censorship Principle: How the Collapse of T Limits the Extent of Worldlines. Zenodo. https://doi.org/10.5281/zenodo.23005290
+Thomas, R. (2026). The Temporal Censorship Principle: How the Collapse of T Limits the Extent of Worldlines. Paper DOI: [10.5281/zenodo.23005290](https://doi.org/10.5281/zenodo.23005290)
 
 We introduce the temporal field T as a dynamical measure of temporal accessibility along timelike geodesics. Its evolution is governed by the expansion scalar θ through
 
@@ -134,13 +136,13 @@ linking the temporal structure of worldlines directly to geodesic focusing. Usin
 
 
 
-Thomas, R. (2026). Notes on Potential Failure Modes for the Global Time Field Framework. Zenodo. https://doi.org/10.5281/zenodo.23401124
+Thomas, R. (2026). Notes on Potential Failure Modes for the Global Time Field Framework. Paper DOI: [10.5281/zenodo.23401124](https://doi.org/10.5281/zenodo.23401124)
 
 This document summarizes a series of stress tests applied to the Global Time Field Framework, a proposed extension connecting general relativity and quantum mechanics through a monotonic scalar time field.
 
 
 
-Thomas, R. (2026). Forward‑Directed Quantum Dynamics in a Monotonic Temporal Field. Zenodo. https://doi.org/10.5281/zenodo.23424946
+Thomas, R. (2026). Forward‑Directed Quantum Dynamics in a Monotonic Temporal Field. Paper DOI: [10.5281/zenodo.23424946](https://doi.org/10.5281/zenodo.23424946)
 
 This paper develops a hypothesis motivated by earlier work on global causal structure: that physical time is
 represented not by the reversible parameter  but by a monotonic temporal field , a scalar that increases
@@ -149,13 +151,13 @@ along physically realizable worldlines and encodes geometric focusing. Under thi
 
 
 
-Thomas, R. (2026). Ordered State Families and the Wheeler-DeWitt Constraint: An FLRW Mini-Superspace Construction. Zenodo. https://doi.org/10.5281/zenodo.24095484
+Thomas, R. (2026). Ordered State Families and the Wheeler-DeWitt Constraint: An FLRW Mini-Superspace Construction. Paper DOI: [10.5281/zenodo.24095484](https://doi.org/10.5281/zenodo.24095484)
 
 The Wheeler-DeWitt equation occupies a central role in canonical quantum gravity and is frequently interpreted as implying a fundamentally timeless universe due to the absence of an explicit time derivative. This interpretation forms the basis of the long-standing Problem of Time. The present work examines a narrower question: whether the Wheeler-DeWitt constraint alone logically forbids an ordered family of physical quantum states.
 
 
 
-Thomas, R. (2026). The Necessity of Fundamental Evolution: Ordering and the Problem of Time in Quantum Gravity. Zenodo. https://doi.org/10.5281/zenodo.24326971
+Thomas, R. (2026). The Necessity of Fundamental Evolution: Ordering and the Problem of Time in Quantum Gravity. Paper DOI: [10.5281/zenodo.24326971](https://doi.org/10.5281/zenodo.24326971)
 
 The problem of time remains one of the central conceptual challenges in canonical quantum gravity. The Wheeler-DeWitt equation eliminates explicit temporal evolution from the formalism, motivating interpretations in which time and dynamics emerge from correlations among physical degrees of freedom. This paper examines an alternative possibility grounded in the previously developed Temporal Field and Ordered States frameworks, in which a fundamental ordering parameter T is proposed as the basis of physical succession rather than an emergent consequence of observed correlations.
 
