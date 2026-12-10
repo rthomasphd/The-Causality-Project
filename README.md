@@ -31,7 +31,8 @@ We present a minimal kinematic framework in which global causal order is decoupl
 
 
 
-Richard, T. (2026). Geometric Realization of Global Causal Structure in Relativistic Spacetime. Zenodo. https://doi.org/10.5281/zenodo.20277485
+Richard, T. (2026). Geometric Realization of Global Causal Structure in Relativistic Spacetime. Zenodo. https://doi.org/10.5281/zenodo.20277485 [10.5281/zenodo.20277485](https://doi.org/10.5281/zenodo.20277485)
+
 
 We demonstrate that global causal structure can be encoded independently of Lorentzian light‑cone kinematics via a scalar time function defining a preferred foliation. Within stably causal spacetimes, this allows superluminal propagation without violation of causal consistency.
 
