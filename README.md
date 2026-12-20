@@ -142,8 +142,8 @@ This document summarizes a series of stress tests applied to the Global Time Fie
 
 
 
-Thomas, R. (2026). **Forward‑Directed Quantum Dynamics in a Monotonic Temporal Field**. Paper DOI: [10.5281/zenodo.23424946](https://doi.org/10.5281/zenodo.23424946)
-
+Thomas, R. (2026). **Forward‑Directed Quantum Dynamics in a Monotonic Temporal Field**. Paper DOI: [10.5281/zenodo.23424946](https://doi.org/10.5281/zenodo.23424946)  | [Download PDF](https://zenodo.org/records/23424946/files/Forward%20Directed%20Quantum%20Dynamics%20in%20a%20Monotonic%20Temporal%20Field%20v2.pdf?download=1)
+ 
 This paper develops a hypothesis motivated by earlier work on global causal structure: that physical time is
 represented not by the reversible parameter  but by a monotonic temporal field , a scalar that increases
 along physically realizable worldlines and encodes geometric focusing. Under this hypothesis, evolution in
